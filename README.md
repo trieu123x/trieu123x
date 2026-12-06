@@ -3,9 +3,10 @@
 ## Hi, I'm Triều
 **AI & Software Engineer @ IKA-KENSAKI** · Hanoi, Vietnam · [Portfolio](https://portfolio-puce-one-rissyoxuv7.vercel.app/) · [Email](mailto:trieudh14@gmail.com)
 
-- Building **Matching SaaS**: a B2B platform that matches companies with Japanese university research, with an AI chat that cites its sources
-- Working on **3D talking avatars** (Gaussian Splatting on FLAME) and **Vietnamese TTS** (VITS + XPhoneBERT)
-- Before: AI Engineer Intern @ Yopaz, building VLM and LLM agent solutions
+- **GenAI & Agents:** LLMs, AI agents (LangGraph), hybrid RAG, vector search
+- **Vision & 3D:** YOLO, VLM, OpenCV, 3D Gaussian Splatting, FLAME avatars
+- **Speech:** Vietnamese TTS (VITS + XPhoneBERT), voice fine-tuning, audio-to-expression
+- **Backend & Infra:** FastAPI, Next.js, PostgreSQL / pgvector, Docker, AWS
 
 [![Tech Stack](https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,ts,react,nextjs,nodejs,postgres,redis,docker,aws,linux,git)](https://skillicons.dev)
 
