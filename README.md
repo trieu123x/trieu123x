@@ -15,6 +15,10 @@ I'm an AI & Software Engineer from Hanoi. I build AI agents, 3D talking avatars 
 - **Speech:** Vietnamese TTS (VITS + XPhoneBERT), voice fine-tuning, audio-to-expression
 - **Backend & Infra:** Python, FastAPI, Next.js, PostgreSQL / pgvector, Docker, AWS
 
+#### 🧰 Tech stack
+
+[![Tech stack](https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,ts,js,react,nextjs,nodejs,postgres,redis,supabase,prisma,docker,aws,githubactions,linux,git&perline=10)](https://skillicons.dev)
+
 #### 💼 Featured projects
 
 - [**AI-Workforce**](https://github.com/trieu123x/AI-Workforce): multi-tenant platform where AI agents (HR, Legal, Finance, ...) work alongside employees
