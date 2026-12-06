@@ -1,15 +1,23 @@
-<div align="left">
+<p>
+  <a href="https://portfolio-puce-one-rissyoxuv7.vercel.app/">Portfolio</a> •
+  <a href="mailto:trieudh14@gmail.com">Email</a> •
+  <a href="https://leetcode.com/u/UnkNoWn843/">LeetCode</a>
+</p>
 
-## Hi, I'm Triều
-**AI & Software Engineer @ IKA-KENSAKI** · Hanoi, Vietnam · [Portfolio](https://portfolio-puce-one-rissyoxuv7.vercel.app/) · [Email](mailto:trieudh14@gmail.com)
+### Hi, I'm Triều 👋
+
+I'm an AI & Software Engineer from Hanoi. I build AI agents, 3D talking avatars and Vietnamese text-to-speech, and ship them as real products.
+
+#### 🛠️ What I work with
 
 - **GenAI & Agents:** LLMs, AI agents (LangGraph), hybrid RAG, vector search
 - **Vision & 3D:** YOLO, VLM, OpenCV, 3D Gaussian Splatting, FLAME avatars
 - **Speech:** Vietnamese TTS (VITS + XPhoneBERT), voice fine-tuning, audio-to-expression
-- **Backend & Infra:** FastAPI, Next.js, PostgreSQL / pgvector, Docker, AWS
+- **Backend & Infra:** Python, FastAPI, Next.js, PostgreSQL / pgvector, Docker, AWS
 
-[![Tech Stack](https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,ts,react,nextjs,nodejs,postgres,redis,docker,aws,linux,git)](https://skillicons.dev)
+#### 💼 Featured projects
 
-<img src="https://raw.githubusercontent.com/trieu123x/trieu123x/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-
-</div>
+- [**AI-Workforce**](https://github.com/trieu123x/AI-Workforce): multi-tenant platform where AI agents (HR, Legal, Finance, ...) work alongside employees
+- [**fall-detection**](https://github.com/trieu123x/fall-detection): video fall detection with YOLO11 + ByteTrack and SigLIP2, F1 0.897
+- [**k-hospital**](https://github.com/trieu123x/k-hospital): hospital appointment platform with a RAG pipeline and streaming LLM chat
+- [**Garbage_detect_and_classify**](https://github.com/trieu123x/Garbage_detect_and_classify): real-time 12-class garbage detection, YOLOv8 + ResNet50
