@@ -1,7 +1,7 @@
 <p>
   <a href="https://portfolio-puce-one-rissyoxuv7.vercel.app/">Portfolio</a> •
   <a href="mailto:trieudh14@gmail.com">Email</a> •
-  <a href="https://leetcode.com/u/UnkNoWn843/">LeetCode</a>
+  <a href="https://www.linkedin.com/in/tri%E1%BB%81u-%C4%91inh-h%E1%BA%A3i-95524038a/">LinkedIn</a>
 </p>
 
 ### Hi, I'm Triều 👋
